@@ -17,3 +17,5 @@ ___
 - Now just choose a fake drive letter and hit finish! <br />
 
 ![image](https://user-images.githubusercontent.com/79979276/162233025-9ddc0772-6767-43fe-8d93-9246eb29b0f0.png)
+
+Now, your WSL drive will always be available from Windows applications!
