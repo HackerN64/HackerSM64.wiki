@@ -40,7 +40,7 @@ To build it, run the command `make -j$nproc` in Linux at the root of your reposi
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
       </td>
-      <td align="center">Exit<br><b><a href=https://github.com/HackerN64/HackerSM64/wiki>HackerSM64 Wiki</a></b>
+      <td align="center">Exit<br><b><a href=https://github.com/HackerN64/HackerSM64/wiki>Back to Wiki Home</a></b>
       </td>
     </tr>
   </tbody>
