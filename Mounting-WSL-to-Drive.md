@@ -23,7 +23,7 @@ Now, your WSL drive will always be available from Windows applications! For even
       </td>
       <td align="center">
         <br>
-        <b>Mounting WSL as a Network Drive<br>
+        <b>Mounting WSL to Drive<br>
         <i><a href=https://github.com/HackerN64/HackerSM64/wiki/Installing-HackerSM64>Installing HackerSM64</a></b></i><br>
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
