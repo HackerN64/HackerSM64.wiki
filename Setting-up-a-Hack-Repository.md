@@ -23,6 +23,8 @@ To build it, run the command `make -j$nproc` in Linux at the root of your reposi
       <td align="center">Previous<br><b><a href=https://github.com/HackerN64/HackerSM64/wiki/Installing-Dependencies>Installing Dependencies</a></b>
       </td>
       <td align="center">
+        Setting up a Hack Repository<br>
+        <i>How to Install HackerSM64</i><br>
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
