@@ -3,7 +3,7 @@
 Welcome to HackerSM64! Whether this is your first time creating a ROM hack for Super Mario 64, an experienced hacker that's moving from binary tools such as ROM Manager, or even a decomp pro installing on a new computer, this is an important reference that you will likely need to use for all of the specific details of setting HackerSM64 up.
 
 ## Windows
-If your computer is running Windows, start at the [Installing WSL](https://github.com/HackerN64/HackerSM64/wiki/Installing-HackerSM64) page.
+If your computer is running Windows, start at the [Installing WSL](https://github.com/HackerN64/HackerSM64/wiki/Installing-WSL) page.
 
 ## Linux
 If your computer is running Linux, start at the [Installing Dependencies](https://github.com/HackerN64/HackerSM64/wiki/Installing-Dependencies) page.
