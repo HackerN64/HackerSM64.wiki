@@ -10,7 +10,8 @@ Welcome to HackerSM64! Whether this is your first time creating a ROM hack for S
     * [Installing the Ubuntu terminal](#installing-the-ubuntu-terminal)
 
 # Installing WSL
-### Only follow this section if you are using a Windows computer! If you are using Linux, you can skip to [Installing Dependencies](#installing-dependencies).
+**Only follow this section if you are using a Windows computer! If you are using Linux, you can skip to [Installing Dependencies](#installing-dependencies).**
+
 **OSX is not currently supported by this guide. You will need a Ubuntu virtual machine if you are on OSX.**
 
 The building tools and dependencies that we use for decompilation projects such as this one are only able to be run on Linux. However, most people use Windows, creating a pretty big problem. Luckily, Microsoft provides functionality with Windows that allows you to run a Linux terminal through Windows itself. This is known as Windows Subsystem for Linux, or WSL for short. WSL is what most decomp hackers use for building their projects, and this part of the tutorial will cover installing it.
