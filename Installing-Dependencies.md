@@ -1,4 +1,4 @@
-HackerSM64 has a few dependencies that it needs in order to compile. 
+HackerSM64 has a few dependencies that need to be installed on your Linux filesystem in order to compile. 
 
 In your Linux terminal, run this command:
 
