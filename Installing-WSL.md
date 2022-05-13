@@ -12,7 +12,8 @@ You can now restart your computer to fully finalize the installation.
 
 If you had already installed WSL in the past using the old method (such as through Rovert's May 2021 tutorial), you are very likely using WSL1, meaning that your compilation time will be much slower. To check, run `wsl -l -v` in a Command Prompt window. If your WSL version is listed as 1, follow these steps to upgrade:
 
-1. Open _**Windows PowerShell**_ as an administrator. Run the command `dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart` to ensure that the virtual machine feature is enabled on your computer.
+1. Open _**Windows PowerShell**_ as an administrator. Run this command to ensure that the virtual machine feature is enabled on your computer:
+    * `dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart`
 2. Restart your computer.
 3. Download and run **[this installer](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)**, or if you're on an ARM64 machine, **[this one](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_arm64.msi)**.
 4. Enter `wsl --set-default-version 2` in Command Prompt.
