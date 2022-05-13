@@ -1,7 +1,7 @@
 # Tutorials
 <details>
     <summary>
-        <h3><a href="https://github.com/HackerN64/HackerSM64/wiki/Installing-HackerSM64">Installing HackerSM64</a></h3>
+        <h2><a href="https://github.com/HackerN64/HackerSM64/wiki/Installing-HackerSM64">Installing HackerSM64</a></h2>
     </summary>
 &nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Installing-WSL">Installing WSL</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Setting-up-the-Ubuntu-Terminal">Setting up the Ubuntu Terminal</a><br>
