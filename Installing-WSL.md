@@ -13,7 +13,7 @@ You can now restart your computer to fully finalize the installation.
     <tr>
       <td align="center">Previous<br><b><a href=https://github.com/HackerN64/HackerSM64/wiki/Installing-HackerSM64>Installing HackerSM64</a></b>
       </td>
-      <td align="center"><br>Current<br>Installing WSL<br>
+      <td align="center">
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
