@@ -25,7 +25,7 @@ To build it, run the command `make -j$nproc` in Linux at the root of your reposi
       <td align="center">
         <br>
         Setting up a Hack Repository<br>
-        <i><a href=https://github.com/HackerN64/HackerSM64/wiki/How-to-Install-HackerSM64>How to Install HackerSM64</a></i><br>
+        <i><a href=https://github.com/HackerN64/HackerSM64/wiki/Installing-HackerSM64>Installing HackerSM64</a></i><br>
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
