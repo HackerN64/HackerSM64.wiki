@@ -11,7 +11,7 @@ You can now restart your computer to fully finalize the installation.
 <table>
   <tbody>
     <tr>
-      <td align="center">Previous<br>Installing HackerSM64
+      <td align="center">Previous<br><b>Installing HackerSM64</b>
       </td>
       <td align="center">
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
@@ -26,7 +26,7 @@ You can now restart your computer to fully finalize the installation.
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
       </td>
-      <td align="center">Next<br>Setting up the Ubuntu terminal
+      <td align="center">Next<br><b>Setting up the Ubuntu terminal</b>
       </td>
     </tr>
   </tbody>
