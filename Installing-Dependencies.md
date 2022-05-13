@@ -29,7 +29,7 @@ Note that, unlike the vanilla SM64 decompilation repository, this repository als
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
       </td>
-      <td align="center">Next<br><b><a href=https://github.com/HackerN64/HackerSM64/wiki/Mounting-WSL-as-a-Network-Drive>Setting up a Hack Repository</a></b>
+      <td align="center">Next<br><b><a href=https://github.com/HackerN64/HackerSM64/wiki/Setting-up-a-Hack-Repository>Setting up a Hack Repository</a></b>
       </td>
     </tr>
   </tbody>
