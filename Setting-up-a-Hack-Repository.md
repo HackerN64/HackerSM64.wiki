@@ -1,6 +1,6 @@
 At this point, you've finished all of the preliminary steps and are now ready to start using this repository itself! As the name of the whole website this is hosted on implies, it is highly recommended that you understand how to use Git. Git is a version control software, meaning that it allows you to smoothly manage different versions and backups of your hack project. A "repository" is just a fancy name for a software project directory that uses Git.
 
-First, you'll want to make sure that you're in your Linux home directory in your terminal by using the `cd ~` command. This is the recommended folder that you should be keeping your repositories within. (You can also keep them within a sub-directory like "SM64" by running `mkdir SM64 && cd SM64`, if you're a fan of organization.)
+First, you'll want to make sure that you're in your Linux home directory in your terminal by using the `cd ~` command. This is your user home directory, and is the recommended folder that you should be keeping your repositories within. (You can also keep them within a sub-directory like "SM64" by running `mkdir SM64 && cd SM64`, if you're a fan of organization.)
 
 Now, you'll want to run the command `git clone https://github.com/HackerN64/HackerSM64.git [name of project]`, of course replacing `[name of project]` with the name of whatever hack you want to create. This "clone" command will create a local copy of the HackerSM64 repository on your local machine. Once it's finished downloading, enter this newly-made directory with the command `cd [name of project]`.
 
