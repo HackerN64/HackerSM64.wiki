@@ -2,7 +2,11 @@ At this point, you've finished all of the preliminary steps and are now ready to
 
 First, you'll want to make sure that you're in your Linux home directory in your terminal by using the `cd ~` command. This is your user home directory, and is the recommended folder that you should be keeping your repositories within. (You can also keep them within a sub-directory like "SM64" by running `mkdir SM64 && cd SM64`, if you're a fan of organization.)
 
+![image](https://user-images.githubusercontent.com/20480418/168221348-aed8bcff-9fbc-4abc-b17f-c59cac2481cc.png)
+
 Now, you'll want to run the command `git clone https://github.com/HackerN64/HackerSM64.git [name of project]`, of course replacing `[name of project]` with the name of whatever hack you want to create. This "clone" command will create a local copy of the HackerSM64 repository on your local machine. Once it's finished downloading, enter this newly-made directory with the command `cd [name of project]`.
+
+![image](https://user-images.githubusercontent.com/20480418/168221538-86587bae-e2a6-4189-996a-fb4fe011142b.png)
 
 Despite having all of the dependencies installed and the game code downloaded, you will still not be able to build your own ROM yet. This is because the Super Mario 64 decompilation project (and any forks of it such as this one) does not provide assets such as textures and music, due to an attempt to make it more legal in the eyes of copyright law. Instead, it extracts these assets from a vanilla SM64 ROM that the user provides. This means that you will need to acquire this vanilla ROM yourself, through some means or another. We cannot provide or link to this ROM ourselves - Google can help you in this case. Make sure that it's the US version, which typically has the `(U)` label on its filename.
 
