@@ -17,7 +17,7 @@ If you're using a Linux distro other than Ubuntu, these are the install strings 
 #### Arch/Manjaro
  - `sudo pacman -Syu`
  - `sudo pacman -S git make capstone g++ gcc pkgconf`
- - You will also need to get `mips64-elf-binutils` and `mips64-elf-gcc` from the AUR
+ - You will also need to get `mips64-elf-binutils` and `mips64-elf-gcc` from the AUR.
 
 <table>
   <tbody>
