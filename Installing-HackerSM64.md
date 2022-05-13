@@ -2,31 +2,14 @@
 
 Welcome to HackerSM64! Whether this is your first time creating a ROM hack for Super Mario 64, an experienced hacker that's moving from binary tools such as ROM Manager, or even a decomp pro installing on a new computer, this is an important reference that you will likely need to use for all of the specific details of setting HackerSM64 up.
 
-***
+## Windows
+If your computer is running Windows, start at the [Installing WSL](https://github.com/HackerN64/HackerSM64/wiki/Installing-HackerSM64) page.
 
-#### Table of Contents  
-* [Installing WSL](#installing-wsl)
-    * [Enabling WSL](#enabling-wsl)
-    * [Installing the Ubuntu terminal](#installing-the-ubuntu-terminal)
-    * [Setting up the Ubuntu terminal](#setting-up-the-ubuntu-terminal)
-    * [Upgrading to WSL2](#upgrading-to-wsl2)
+## Linux
+If your computer is running Linux, start at the [Installing Dependencies](https://github.com/HackerN64/HackerSM64/wiki/Installing-Dependencies) page.
 
-# Installing WSL
-**Only follow this section if you are using a Windows computer! If you are using Linux, you can skip to [Installing Dependencies](#installing-dependencies).**
-
-**OSX is not currently supported by this guide. You will need a Ubuntu virtual machine if you are on OSX.**
-
-The building tools and dependencies that we use for decompilation projects such as this one are only able to be run on Linux. However, most people use Windows, creating a pretty big problem. Luckily, Microsoft provides functionality with Windows that allows you to run a Linux terminal through Windows itself. This is known as Windows Subsystem for Linux, or WSL for short. WSL is what most decomp hackers use for building their projects, and this part of the tutorial will cover installing it and setting it up.
-
-## Enabling WSL
-
-Installing WSL onto your computer is much simpler now, thanks to a recent Windows update. Before installing, make sure that your version of Windows is fully up to date (on either Windows 10 or 11). This will give you access to the command that streamlines the whole process for you.
-
-Additionally, make sure that virtualization is enabled in your computer's BIOS. This can have different names depending on your CPU and motherboard vendor, but it's typically called either _**AMD SVM**_, _**AMD-V**_, or _**Intel VT-x**_.
-
-Run a command line terminal as an administrator. Enter the command `wsl --install`. This will do most things that you need for installing WSL automatically, defaulting to the Ubuntu distribution. This will also automatically set your WSL version to WSL2, which is much faster than the version used in the past. If you had already installed WSL using the old method in the past and would like to upgrade to WSL2, follow [this guide](https://crouton.net/). <sup>(does not exist yet)</sup>
-
-You can now restart your computer to fully finalize the installation.
+## OSX
+If your computer is running OSX, set up a virtual machine for Ubuntu. This will not be covered by this guide. Afterwards, start at the [Installing Dependencies](https://github.com/HackerN64/HackerSM64/wiki/Installing-Dependencies) page.
 
 ## Setting up the Ubuntu terminal
 
