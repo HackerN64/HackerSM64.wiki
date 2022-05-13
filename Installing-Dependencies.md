@@ -22,7 +22,7 @@ If you're using a Linux distro other than Ubuntu, these are the install strings 
 <table>
   <tbody>
     <tr>
-      <td align="center">Previous<br><b><a href=https://github.com/HackerN64/HackerSM64/wiki/Mounting-WSL-as-a-Network-Drive>Mounting WSL as a Network Drive</a></b>
+      <td align="center">Previous<br><b><a href=https://github.com/HackerN64/HackerSM64/wiki/Mounting-WSL-to-Drive>Mounting WSL to Drive</a></b>
       </td>
       <td align="center">
         <br>
