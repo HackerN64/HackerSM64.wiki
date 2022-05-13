@@ -6,6 +6,7 @@ In your Ubuntu terminal, run this command:
 
 Note that, unlike the vanilla SM64 decompilation repository, this repository also requires the `gcc-mips-linux-gnu` package.
 
+***
 
 If you're using a Linux distro other than Ubuntu, these are the install strings you should use instead:
 
