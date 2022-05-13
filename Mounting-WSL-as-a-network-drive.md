@@ -1,6 +1,3 @@
-
-# Mounting WSL as a network drive
-
 The purpose of this is to allow you to easily access your WSL files in Windows explorer, or through Blender/other program's file interfaces. This is essential because it allows you to have your repo directly inside of WSL, which can prevent various permission issues, while **dramatically** speeding up compilation time!
 
 ___
