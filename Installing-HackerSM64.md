@@ -1,15 +1,12 @@
 # This tutorial is currently a work in progress, and is not finished.
 
 Welcome to HackerSM64! Whether this is your first time creating a ROM hack for Super Mario 64, an experienced hacker that's moving from binary tools such as ROM Manager, or even a decomp pro installing on a new computer, this is an important reference that you will likely need to use for all of the specific details of setting HackerSM64 up.
-
-## Windows
-If your computer is running Windows, start at the [Installing WSL](https://github.com/HackerN64/HackerSM64/wiki/Installing-WSL) page.
-
-## Linux
-If your computer is running Linux, start at the [Installing Dependencies](https://github.com/HackerN64/HackerSM64/wiki/Installing-Dependencies) page.
-
-## OSX
-If your computer is running OSX, set up a virtual machine for Ubuntu. This will not be covered by this guide. Afterwards, start at the [Installing Dependencies](https://github.com/HackerN64/HackerSM64/wiki/Installing-Dependencies) page.
+| Operating System | Where to Start |
+| :---:            | ---
+| <img src="https://camo.githubusercontent.com/05eece38536aac5c8437e2cb46362e545443a80922c5e28463530726a6d186ac/68747470733a2f2f6564656e742e6769746875622e696f2f537570657254696e7949636f6e732f696d616765732f7376672f77696e646f77732e737667" width="25" /><br>Windows | If your computer is running Windows, start at the **[Installing WSL](https://github.com/HackerN64/HackerSM64/wiki/Installing-WSL)** page.
+| <img src="https://camo.githubusercontent.com/c100a44b540f6bcea3f7bae169d5f75b44e8994a83deeaf2e9b7e7f9523c8bd3/68747470733a2f2f6564656e742e6769746875622e696f2f537570657254696e7949636f6e732f696d616765732f7376672f7562756e74752e737667" width="25" /><br>Ubuntu | If your computer is running Ubuntu, start at the **[Installing Dependencies](https://github.com/HackerN64/HackerSM64/wiki/Installing-Dependencies)** page.
+| <img src="https://camo.githubusercontent.com/875b2967090ac970937698e92e1bfeefdc6168b9afb428aabfe321e19d549d74/68747470733a2f2f6564656e742e6769746875622e696f2f537570657254696e7949636f6e732f696d616765732f7376672f6c696e75782e737667" width="25" /><br>Other Linux | If your computer is running a Linux distro other than Ubuntu, it's possible that some commands in this guide will be different for your system (especially if it's not Debian-based). Proceed with caution and start at the **[Installing Dependencies](https://github.com/HackerN64/HackerSM64/wiki/Installing-Dependencies)** page.
+| <img src="https://camo.githubusercontent.com/8224804e28d6c0e0ff71792abdd5c129578f42d497bba17734f2e21b1cf134e6/68747470733a2f2f6564656e742e6769746875622e696f2f537570657254696e7949636f6e732f696d616765732f7376672f6170706c652e737667" width="25" /><br>macOS | If your computer is running macOS, set up a virtual machine for Ubuntu. This will not be covered by this guide. Afterwards, start at the **[Installing Dependencies](https://github.com/HackerN64/HackerSM64/wiki/Installing-Dependencies)** page.
 
 ## Setting up the Ubuntu terminal
 
