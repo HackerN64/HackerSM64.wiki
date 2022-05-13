@@ -1,5 +1,3 @@
-# This tutorial is currently a work in progress, and is not finished.
-
 Welcome to HackerSM64! Whether this is your first time creating a ROM hack for Super Mario 64, an experienced hacker that's moving from binary tools such as ROM Manager, or even a decomp pro installing on a new computer, this is an important reference that you will likely need to use for all of the specific details of setting HackerSM64 up.
 | Operating System | Where to Start |
 | :---:            | ---
