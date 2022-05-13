@@ -11,7 +11,7 @@ You can now restart your computer to fully finalize the installation.
 <table>
   <tbody>
     <tr>
-      <td align="center">Previous<br><b>Installing HackerSM64</b>
+      <td align="center">Previous<br><b><a href=https://github.com/HackerN64/HackerSM64/wiki/Installing-HackerSM64>Installing HackerSM64</a></b>
       </td>
       <td align="center">
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
@@ -27,7 +27,7 @@ You can now restart your computer to fully finalize the installation.
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
         <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
       </td>
-      <td align="center">Next<br><b>Setting up the Ubuntu terminal</b>
+      <td align="center">Next<br><b><a href=https://github.com/HackerN64/HackerSM64/wiki/Setting-up-the-Ubuntu-terminal>Setting up the Ubuntu terminal</a></b>
       </td>
     </tr>
   </tbody>
