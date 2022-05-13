@@ -6,6 +6,17 @@ In your Linux terminal, run this command:
 
 Note that, unlike the vanilla SM64 decompilation repository, this repository also requires the `gcc-mips-linux-gnu` package.
 
+### Known install strings for other Linux distros
+
+#### Fedora/CentOS/RHEL
+ - `sudo dnf update`
+ - `sudo dnf install binutils-mips64-linux-gnu base-devel git capstone-devel pkgconf python3 gcc-mips-linux-gnu`
+
+#### Arch/Manjaro
+ - `sudo pacman -Syu`
+ - `sudo pacman -S git make capstone g++ gcc pkgconf`
+ - You will also need to get `mips64-elf-binutils` and `mips64-elf-gcc` from the AUR
+
 <table>
   <tbody>
     <tr>
