@@ -8,6 +8,7 @@ Welcome to HackerSM64! Whether this is your first time creating a ROM hack for S
 * [Installing WSL](#installing-wsl)
     * [Enabling WSL](#enabling-wsl)
     * [Installing the Ubuntu terminal](#installing-the-ubuntu-terminal)
+    * [Setting up the Ubuntu terminal](#setting-up-the-ubuntu-terminal)
 
 # Installing WSL
 **Only follow this section if you are using a Windows computer! If you are using Linux, you can skip to [Installing Dependencies](#installing-dependencies).**
@@ -37,5 +38,7 @@ Although you have enabled WSL within your computer, this does not actually allow
 Open the _**Microsoft Store**_ on your computer. On its search bar, type in _**"ubuntu"**_. The first result that comes up, simply called "Ubuntu", should be the one that you want. Install this.
 
 ![image](https://user-images.githubusercontent.com/20480418/168188911-a6758cd3-f461-4196-82d4-0243093bf293.png)
+
+## Setting up the Ubuntu terminal
 
 Now, you can launch the newly downloaded _**Ubuntu**_ application. This will open a terminal not too unlike the Windows Command Line.
