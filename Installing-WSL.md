@@ -17,7 +17,7 @@ If you had already installed WSL in the past using the old method (such as throu
 2. Restart your computer.
 3. Download and run **[this installer](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)**, or if you're on an ARM64 machine, **[this one](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_arm64.msi)**.
 4. Enter `wsl --set-default-version 2` in Command Prompt.
-5. Finally, enter `wsl --set-version <distro name> 2` as well, replacing `<distro name>` with the name of your distribution as shown from `wsl -l -v` before, such as "Ubuntu".
+5. Finally, enter `wsl --set-version <distro name> 2` as well, replacing `<distro name>` with the name of your distribution as shown from `wsl -l -v` before, such as `Ubuntu`.
 
 <table>
   <tbody>
