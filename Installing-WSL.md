@@ -4,9 +4,18 @@ Installing WSL onto your computer is much simpler now, thanks to a recent Window
 
 Additionally, make sure that virtualization is enabled in your computer's BIOS. This can have different names depending on your CPU and motherboard vendor, but it's typically called either _**AMD SVM**_, _**AMD-V**_, or _**Intel VT-x**_.
 
-Run a command line terminal as an administrator. Enter the command `wsl --install`. This will do most things that you need for installing WSL automatically, defaulting to the Ubuntu distribution. This will also automatically set your WSL version to WSL2, which is much faster than the version used in the past. If you had already installed WSL using the old method in the past and would like to upgrade to WSL2, follow [this guide](https://crouton.net/). <sup>(does not exist yet)</sup>
+Run a command line terminal as an administrator. Enter the command `wsl --install`. This will do most things that you need for installing WSL automatically, defaulting to the Ubuntu distribution. This will also automatically set your WSL version to WSL2, which is much faster than the version used in the past.
 
 You can now restart your computer to fully finalize the installation.
+
+***
+
+If you had already installed WSL in the past using the old method (such as through Rovert's May 2021 tutorial), you are very likely using WSL1, meaning that your compilation time will be much slower. To check, run `wsl -l -v` in a Command Prompt window. If your WSL version is listed as 1, follow these steps to upgrade:
+
+1. Open _**Windows PowerShell**_ as an administrator. Run the command `dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart` to ensure that the virtual machine feature is enabled on your computer.
+2. Restart your computer.
+3. Download and run **[this installer](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)**, or if you're on an ARM64 machine, **[this one](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_arm64.msi)**.
+4. Enter `wsl --set-default-version 2` in Command Prompt.
 
 <table>
   <tbody>
