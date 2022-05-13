@@ -17,7 +17,10 @@ Next, enter the command `sudo apt upgrade`. (You will not need to enter your pas
 <table>
   <tbody>
     <tr>
-      <td align="center">Previous<br><b><a href=https://github.com/HackerN64/HackerSM64/wiki/Installing-WSL>Installing WSL</a></b>
+      <br>
+      <td align="center">Previous<br><b><a href=https://github.com/HackerN64/HackerSM64/wiki/Installing-WSL>Installing WSL</a></b><br>
+      <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+      <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
       </td>
       <td align="center">
         <br>
