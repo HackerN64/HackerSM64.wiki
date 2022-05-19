@@ -12,7 +12,7 @@ If you're using a Linux distro other than Ubuntu, these are the install strings 
 
 #### Fedora/CentOS/RHEL
  - `sudo dnf update`
- - `sudo dnf install binutils-mips64-linux-gnu base-devel git capstone-devel pkgconf python3 gcc-mips-linux-gnu`
+ - `sudo dnf install binutils-mips64-linux-gnu base-devel git capstone-devel pkgconf python3 gcc-mips64-linux-gnu`
 
 #### Arch/Manjaro
  - `sudo pacman -Syu`
