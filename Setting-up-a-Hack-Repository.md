@@ -17,7 +17,7 @@ Once you've obtained a ROM of the vanilla US version of SM64, rename it to the f
 ![image](https://user-images.githubusercontent.com/20480418/168218882-f31f18bd-01c0-4e2b-87c7-458058fd512a.png)
 
 
-To build it, run the command `make -j$nproc` in Linux at the root of your repository. After a few seconds of a lot of text running across the screen as part of the build process, you will have just created your first ROM! You can find it at `<name of project>/build/us_n64/sm64.z64`, which can be run in any good N64 emulator (or even loaded onto a real N64 with a flash cart).
+To build it, run the command `make -j$(nproc)` in Linux at the root of your repository. After a few seconds of a lot of text running across the screen as part of the build process, you will have just created your first ROM! You can find it at `<name of project>/build/us_n64/sm64.z64`, which can be run in any good N64 emulator (or even loaded onto a real N64 with a flash cart).
 
 <table>
   <tbody>
