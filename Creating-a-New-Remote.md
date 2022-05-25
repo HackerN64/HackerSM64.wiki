@@ -1,3 +1,5 @@
+(wip)
+
 In case you need to back up your repository, put it on another computer, or show it to someone else, you're going to need it to be saved online. Every Git repository is linked to an online copy known as a remote. For example, the main HackerSM64 webpage itself is a remote. This HackerSM64 remote is what your local repository is set to use, which is something you do not want. Basically, Git thinks that you're making changes to HackerSM64 itself, and when it tries to put it online, it'll try to put the changes specific to your hack onto the base HackerSM64 repository that everyone uses. So, you're going to want to make your own GitHub page for this.
 
 Of course, make sure that you have an account on GitHub. Once you've done that, you can create a new remote repository. Click on the `+` in the upper right hand side of the screen, and click `New repository`.
