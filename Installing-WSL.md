@@ -10,7 +10,7 @@ You can now restart your computer to fully finalize the installation.
 
 ***
 
-## Alternative: Upgrading from WSL 1
+### Alternative: Upgrading from WSL 1
 
 If you had already installed WSL in the past using the old method (such as through Rovert's May 2021 tutorial), you are very likely using WSL1, meaning that your compilation time will be much slower. To check, run `wsl -l -v` in a Command Prompt window. If your WSL version is listed as 1, follow these steps to upgrade:
 
