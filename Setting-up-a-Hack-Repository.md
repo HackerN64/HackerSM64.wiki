@@ -12,8 +12,6 @@ Despite having all of the dependencies installed and the game code downloaded, y
 
 Once you've obtained a ROM of the vanilla US version of SM64, rename it to the filename `baserom.us.z64`. Keep this in a safe place, as you will need it for every hack that you create. Copy it into the root folder of the repository you made earlier, and congratulations, HackerSM64 will now be able to build!
 
-(NOTE: Currently, you will also need a Japanese ROM of SM64, typically labeled `(J)`. Name this `baserom.jp.z64` and place it in the same directory. This requirement will be removed in the 2.0.2 version.)
-
 ![image](https://user-images.githubusercontent.com/20480418/168218882-f31f18bd-01c0-4e2b-87c7-458058fd512a.png)
 
 
