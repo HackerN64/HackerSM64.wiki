@@ -15,6 +15,7 @@
     <summary>
         <h2>Pro Tips</h2>
     </summary>
-&nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Installing-WSL">Getting Started: Git</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Getting-Started:-Git">Getting Started: Git</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Getting-Started:-Git">Fixing Common Oopsies With Git</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Terminal-Tips-and-Tricks">Terminal Tips and Tricks</a><br>
 </details>
