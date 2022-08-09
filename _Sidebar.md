@@ -11,3 +11,10 @@
 </details>
 <h3>• <a href="https://github.com/HackerN64/HackerSM64/wiki/S2DEX-Text-Engine">S2DEX Text Engine</a></h3>
 <h3>• <a href="https://github.com/HackerN64/HackerSM64/wiki/Puppy-Camera-2">Puppy Camera 2</a></h3><br>
+<details>
+    <summary>
+        <h2>Pro Tips</h2>
+    </summary>
+&nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Installing-WSL">Getting Started: Git</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Setting-up-the-Ubuntu-Terminal">Terminal Tips and Tricks</a><br>
+</details>
