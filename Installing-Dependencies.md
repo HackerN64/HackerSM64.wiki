@@ -14,7 +14,14 @@ If you're using a Linux distro other than Ubuntu, these are the install strings 
  - `sudo dnf update`
  - `sudo dnf install binutils-mips64-linux-gnu base-devel git capstone-devel pkgconf python3 gcc-mips64-linux-gnu`
 
-#### Arch/Manjaro
+#### Arch/Manjaro/Steam Deck
+##### We have an unofficial PKGBUILD now!
+ - Use a quicker build script to both install dependencies and build the game!
+    - Baseroms must be placed in your home folder (`/home/(username)/` or `~/`)
+    - Download the [PKGBUILD](https://gist.githubusercontent.com/someone2639/27783d5990290ff81c8f1326cbc8efcf/raw/d32ee124b2bdc819e87ca0cf826802941b26dba4/PKGBUILD) and place in a new folder
+    - Run `makepkg -s` in that folder
+    - Your repository will live in `(that folder)/src/HackerSM64-develop-2.1.0` for you to play around with (or move to an easier location)
+##### Grab Dependencies Manually
  - `sudo pacman -Syu`
  - `sudo pacman -S git make capstone gcc pkgconf`
  - You will also need some packages from the AUR:
