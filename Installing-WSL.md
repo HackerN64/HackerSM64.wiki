@@ -4,7 +4,7 @@ Installing WSL onto your computer is much simpler now, thanks to a recent Window
 
 Additionally, make sure that virtualization is enabled in your computer's BIOS. This can have different names depending on your CPU and motherboard vendor, but it's typically called either _**AMD SVM**_, _**AMD-V**_, or _**Intel VT-x**_.
 
-Run a command line terminal as an administrator. Enter the command `wsl --install`. This will do most things that you need for installing WSL automatically, defaulting to the Ubuntu distribution. This will also automatically set your WSL version to WSL2, which is much faster than the version used in the past.
+Run a command line terminal as an administrator. Enter the command `wsl --install --inbox --web-download`. This will do most things that you need for installing WSL automatically, defaulting to the Ubuntu distribution. This will also automatically set your WSL version to WSL2, which is much faster than the version used in the past.
 
 You can now restart your computer to fully finalize the installation.
 
