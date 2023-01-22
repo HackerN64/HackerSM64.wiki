@@ -10,7 +10,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Setting-up-a-Hack-Repository">Setting up a Hack Repository</a><br>
 </details>
 <h3>• <a href="https://github.com/HackerN64/HackerSM64/wiki/S2DEX-Text-Engine">S2DEX Text Engine</a></h3>
-<h3>• <a href="https://github.com/HackerN64/HackerSM64/wiki/Puppy-Camera-2">Puppy Camera 2</a></h3><br>
+<h3>• <a href="https://github.com/HackerN64/HackerSM64/wiki/Puppy-Camera-2">Puppy Camera 2</a></h3>
 <h3>• <a href="https://github.com/HackerN64/HackerSM64/wiki/BETTER_REVERB-Documentation">BETTER_REVERB</a></h3><br>
 <details>
     <summary>
