@@ -91,7 +91,7 @@ BETTER_REVERB presets are located in `src/audio/data.c`. Here is a description o
 
 - BETTER_REVERB requires a lot of memory, but you may not need to use all of it if you're interested in performance.
   - Memory allocation is defined by `BETTER_REVERB_SIZE` in `src/audio/synthesis.h`, and can be adjusted as needed to optimize and not waste memory usage.
-  - To get a better idea of how much memory is actually being used at any point in time, enable `PUPPYPRINT_DEBUG` in `include/config/config_debug` and look at the Audio page.
+  - To get a better idea of how much memory is actually being used at any point in time, enable `PUPPYPRINT_DEBUG` in `include/config/config_debug.h` and look at the Audio page.
   - If an insufficient amount of memory has been allocated, an assertion should be thrown that will trigger an immediate game crash. This is to prevent the alternative option, which most likely would manifest itself in the form of either an unrelated crash or some seriously unpleasant game audio.
 
 - For a more specific perspective on roughly (albeit not exactly) what's going on under the hood, please reference [this diagram](https://freeverb3vst.osdn.jp/tips/REV_algo.jpg).
