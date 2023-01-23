@@ -13,13 +13,13 @@ To use BETTER_REVERB, uncomment the define that can be located in `include/confi
 - `SET_BACKGROUND_MUSIC_WITH_REVERB` takes in four arguments:
   - `settingsPreset` - The vanilla reverb preset to be used with the sequence. When using your own BETTER_REVERB presets that are not set to fall back to the vanilla settings, this argument becomes relatively unimportant.
   - `seq` - The ID of the sequence you want to play for your area. To play no background music, submit this command with `SEQ_SOUND_PLAYER` as an input.
-  - `reverbPresetConsole` - BETTER_REVERB preset ID to use when playing on console
-  - `reverbPresetEmulator` - BETTER_REVERB preset ID to use when playing on emulator
+  - `reverbPresetConsole` - BETTER_REVERB preset ID to use when playing on console.
+  - `reverbPresetEmulator` - BETTER_REVERB preset ID to use when playing on emulator.
 
 - `SET_MENU_MUSIC_WITH_REVERB` takes in three arguments:
-  - `seq` - The ID of the sequence you want to play for your area. To play no background music, submit this command with `SEQ_SOUND_PLAYER` as an input.
-  - `reverbPresetConsole` - BETTER_REVERB preset ID to use when playing on console
-  - `reverbPresetEmulator` - BETTER_REVERB preset ID to use when playing on emulator
+  - `seq` - The ID of the sequence you want to play for your menu. To play no background music, submit this command with `SEQ_SOUND_PLAYER` as an input.
+  - `reverbPresetConsole` - BETTER_REVERB preset ID to use when playing on console.
+  - `reverbPresetEmulator` - BETTER_REVERB preset ID to use when playing on emulator.
 
 The list of BETTER_REVERB presets to choose from is defined in `src/audio/data.c` and can be edited to include custom presets as desirable. When using the vanilla level script commands without preset specifications, BETTER_REVERB preset 0 will always be selected (which by default is set to use vanilla reverb). There are eventual plans to integrate native support for this into fast64, which will eliminate the need for manually overriding the level script commands with custom exports.
 
