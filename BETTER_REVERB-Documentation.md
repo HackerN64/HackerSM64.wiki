@@ -73,7 +73,7 @@ BETTER_REVERB presets are located in `src/audio/data.c`. Here is a description o
 - `*delaysL` and `*delaysR`
   - Advanced parameters; pointers to an array of values that represent buffer sizes of each respective filter.
   - Larger buffer sizes correspond to signal delay.
-  - In general, these are most when similar in total but not matching one another for both left and right signals.
+  - In general, these are best when each group of 3 filters is cumulatively similar between left and right but also not matching one another.
   - Larger buffers require allocating more memory in-game.
 
 - `*reverbMultsL` and `*reverbMultsR`
