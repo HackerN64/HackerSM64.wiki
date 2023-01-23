@@ -1,6 +1,10 @@
 # Summary
 
-The "BETTER_REVERB" patch is designed to override vanilla Super Mario 64's idea of reverb, which really is just nothing more than a basic echo effect. This patch aims to bring in a much more convincing soundscape that can make your hack's music and environment really stand out. BETTER_REVERB uses an optimized CPU algorithm that makes it suitable for use with console hacks when fed the right parameters. Note that this specific documentation only applies to HackerSM64 versions 2.1 or newer.
+The "BETTER_REVERB" patch is designed to override vanilla Super Mario 64's idea of reverb, which really is just nothing more than a basic echo effect. This patch aims to bring in a much more convincing soundscape that can make your hack's music and environment really stand out.
+
+BETTER_REVERB uses an optimized CPU algorithm that makes it suitable for use with console hacks when fed the right parameters. Although, keep in mind that it will generally eat a fair bit of CPU when in use. It is important to be conservative with your preset parameter selections in CPU-heavy situations, especially if you want to support console. BETTER_REVERB's runtime demand on its own is always constant, and will not change unless the preset it's using changes. More details relating to performance can be found in the [presets section](https://github.com/HackerN64/HackerSM64/wiki/BETTER_REVERB-Documentation/#better_reverb-presets).
+
+Note that this specific documentation only applies to HackerSM64 versions 2.1 or newer.
 
 # Setup
 
@@ -28,7 +32,7 @@ BETTER_REVERB presets are located in `src/audio/data.c`. Here is a description o
 - `downsampleRate`
   - This value lowers the resolution of the incoming audio signal exponentially, which can help to lower game performance or reduce some higher frequencies in the response.
   - A value of 1 represents no downsampling, 2 cuts the sample rate in half, and 3 cuts it into a quarter. This also corresponds directly with memory requirements. Values larger than 3 are known to crash the game.
-  - Values of 0 and below can be used to disable BETTER_REVERB entirely, and opt to use vanilla reverb instead.
+  - Values of 0 and below can be used to disable BETTER_REVERB entirely, and opt to use vanilla reverb instead. Opting for vanilla reverb can also be a good CPU saving measure if necessary.
   - Counterintuitively, larger downsample rates will hit the game's frequency limit much sooner and may hinder the effect on some sounds as a result, so lower values are typically recommended when it is affordable to do so.
 
 - `isMono`
@@ -47,7 +51,7 @@ BETTER_REVERB presets are located in `src/audio/data.c`. Here is a description o
   - This corresponds almost directly with sound delay. Larger values will take longer to circulate back to the beginning, which makes the sound feel more distant and open. Smaller values would be recommended for enclosed spaces.
   - Smaller values will also decay a bit faster than larger values.
   - A negative window size value will fall back to using the vanilla preset value. Values that are otherwise too small or too large will be automatically resized as necessary in order to not cause fatal issues in the game.
-  - A window size of exactly 0 can be used to disable ALL reverb, including the effects of vanilla reverb.
+  - A window size of exactly 0 can be used to disable ALL reverb, including the effects of vanilla reverb. This will save a very significant amount of performance overhead, but is generally not recommended as it is atypical of even vanilla SM64 to do this.
 
 - `gain`
   - How much of the final signal to retransmit back into the input circular buffer.
