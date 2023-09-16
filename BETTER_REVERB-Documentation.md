@@ -25,18 +25,21 @@ The list of BETTER_REVERB presets to choose from is defined in `src/audio/data.c
 
 # BETTER_REVERB Presets
 
-### Parameters
+### Main Parameters
 
 BETTER_REVERB presets are located in `src/audio/data.c`. Here is a description of the parameters in order:
 
+- `useLightweightSettings`
+  - This will offer an extra boost of performance, while trading off some configurability.
+  - Please see the [lightweight parameters section](https://github.com/HackerN64/HackerSM64/wiki/BETTER_REVERB-Documentation/#lightweight-parameters) for more details.
+
 - `downsampleRate`
   - This value lowers the resolution of the incoming audio signal exponentially, which can help to lower game performance or reduce some higher frequencies in the response.
-  - A value of 1 represents no downsampling, 2 cuts the sample rate in half, and 3 cuts it into a quarter. This also corresponds directly with memory requirements. Values larger than 3 are known to crash the game.
-  - Values of 0 and below can be used to disable BETTER_REVERB entirely, and opt to use vanilla reverb instead. Opting for vanilla reverb can also be a good CPU saving measure if necessary.
-  - Counterintuitively, larger downsample rates will hit the game's frequency limit much sooner and may hinder the effect on some sounds as a result, so lower values are typically recommended when it is affordable to do so.
+  - A value of 1 represents no downsampling, 2 cuts the sample rate in half, and 3 cuts it into a quarter, etc. This also corresponds directly with memory requirements. Downsampling can reduce the reverb's quality in a hurry, most noticeably at around 3+. Values larger than 5 or so may be unstable and lead to game crashes.
+  - Values of 0 and below can be used to disable BETTER_REVERB entirely, and opt to use vanilla reverb instead. Opting for vanilla reverb can also be a good CPU saving measure if necessary, or if detailed reverb is just not needed for a particular area.
 
 - `isMono`
-  - Reverb will be downmixed and processed only on the left channel, in order to create a mono signal.
+  - Reverb will be downmixed and processed only on a single channel, in order to create a mono signal.
   - This can help to nearly double performance, but really adversely affects the immersion of the soundscape.
   - It is almost never recommended to use this setting.
 
@@ -45,6 +48,7 @@ BETTER_REVERB presets are located in `src/audio/data.c`. Here is a description o
   - Filter count must always be a multiple of and no less than 3, and will always be no greater than `NUM_ALLPASS` defined in `src/audio/syntheses.h`.
   - More filters provide additional quality and a more enriched sound at the cost of additional performance and memory usage.
   - When needing to optimize for performance, this is the first recommended value to decrease in most circumstances.
+  - Value overridden when `useLightweightSetting` is enabled.
 
 - `windowSize`
   - The sample size of the main reverb circular buffer.
@@ -63,35 +67,63 @@ BETTER_REVERB presets are located in `src/audio/data.c`. Here is a description o
   - Advanced parameter; affects the signal immediately retransmitted back into the filter buffers.
   - Mostly used to tune the first 2 of every 3 filters.
   - Mid-high values typically yield the strongest effect.
+  - Value overridden when `useLightweightSetting` is enabled.
 
 - `reverbIndex`
   - Advanced parameter; affects the intensity of the signal transmitted into the next group of 3 filters.
   - Mostly used to tune the result coming from the last of every 3 filters.
   - The filters are cyclic, therefore using only one grouping of 3 filters does not render this parameter useless.
   - Be careful with this parameter; values that are too high can result in some terrible feedback!
+  - Value overridden when `useLightweightSetting` is enabled.
 
 - `*delaysL` and `*delaysR`
-  - Advanced parameters; pointers to an array of values that represent buffer sizes of each respective filter.
-  - Larger buffer sizes correspond to signal delay.
-  - In general, these are best when each group of 3 filters is cumulatively similar between left and right but also not matching one another.
+  - Advanced parameters; pointers to an array of values that represent the buffer sizes of each respective filter.
+  - Larger buffer sizes correspond to increased signal delay.
+  - In general, these are most balanced when the cumulative total of each group of 3 filters is similar between left and right but also not matching one another.
   - Larger buffers require allocating more memory in-game.
 
 - `*reverbMultsL` and `*reverbMultsR`
   - Advanced parameters; pointers to an array of values that represent multipliers for the final output signal of each group of 3 filters.
   - This differs from `reverbIndex` in that it is only applied to the final output signal. `reverbIndex` does not get applied to the final output signal directly at all.
   - Differing left and right values can add a bit of stereo depth to your sound, but may be somewhat difficult to balance properly. When only using 3 filters, the left and right values will be averaged together to help counteract this potential imbalance.
+  - These settings are ignored when using lightweight settings.
+  - Values overridden when `useLightweightSetting` is enabled.
+
+### Lightweight Parameters
+
+When `useLightweightSettings` is enabled in your BETTER_REVERB preset, some of the other parameters will be overridden by special constants defined in `src/audio/synthesis.h`. By using precompiled constants with predictive behaviors, BETTER_REVERB can instead run a more optimized function that can reduce CPU overhead substantially. These constants are not configurable at runtime however, and the lightweight parameters will apply to every single preset with `useLightweightSettings` enabled. Keep this in mind in order to make the most out of balancing your aesthetic desires with your game's runtime performance.
+
+Here is a description of the lightweight parameters in order:
+
+- `BETTER_REVERB_FILTER_COUNT_LIGHT`
+  - Overrides `filterCount`
+  - This represents the number of all-pass filters to use when processing the reverb.
+  - The lightweight filter count setting is special in that it does not need to be a multiple of 3.
+    - Values from 2 to `NUM_ALLPASS` are all valid, although 3 is usually recommended. A value of 2 will improve performance at the cost of saturation, while values larger than 3 can offset the performance benefits of using lightweight settings in the first place.
+    - Values that are still multiples of 3 (but not 3) will behave differently than their non-lightweight counterparts.
+
+- `BETTER_REVERB_GAIN_INDEX_LIGHT`
+  - Overrides `gainIndex`
+  - Advanced parameter; affects the signal immediately retransmitted back into a filter or the next filter in the chain (for all filters but the final one).
+
+- `BETTER_REVERB_REVERB_INDEX_LIGHT`
+  - Overrides `reverbIndex`
+  - Advanced parameter; affects the intensity of the signal from the last filter retransmitted back into the first filter.
+
+- `BETTER_REVERB_MULTIPLE_LIGHT`
+  - Overrides `*reverbMultsL` and `*reverbMultsR`
+  - Advanced parameter; multiplier for the final output signal of the very last filter.
 
 ### Additional Notes
 
-- When using a set of demanding parameters for emulator, any emulators that are using a counter factor greater than 1 can suffer horribly and pretty much render the game unplayable. With no performance restrictions whatsoever, even counter factor 1 may not be good enough to run at full speed.
+- When using a set of demanding parameters for emulator, any emulators that are using a counter factor greater than 1 or that are not overclocking CPU can suffer horribly and pretty much render the game unplayable. With no performance restrictions whatsoever, even counter factor 1 may not be good enough to run at full speed, or at the very least may increase level load times dramatically. **(NOTE: At the time of writing, very high CPU demands on emulator can also lead to random crashes, so please follow one of the below suggestions!)**
   - To get around this problem, please enable RCVI Hack in `include/config/config_rom.h`.
   - If you do not want to use RCVI Hack, try to keep your emulator presets in check with console-acceptable requirements, or just share the same preset between console and emulator (assuming said preset actually runs sufficiently on console).
 
-- **IMPORTANT:** If after changing the parameters, you hear increasing noise followed by a sudden disappearance of reverb and/or scratchy audio, this indicates an s16 overflow.
-  - If this happens, stop immediately and reduce the parameters at fault. This becomes a ticking time bomb, and may eventually result in _**destructively loud noise**_ if it reaches the point of s32 overflow.
-  - Depending on the violating parameters chosen, you probably won't ever experience s32 overflow, but s16 overflow is still not a pleasant experience.
-  - Checks to prevent this have not been implemented in order to maximize performance potential, so choose your parameters wisely. The current defaults are unlikely to have this problem.
-  - Generally speaking, a sound that doesn't seem to be fading at a natural rate is a parameter red flag (also known as feedback).
+- **IMPORTANT:** If after changing the parameters, you hear developing noise that keeps increasing in intensity, this likely indicates a usage of unstable reverb parameters.
+  - This is known as sound feedback. If this happens, stop immediately and reduce any suspect parameters. Noise like this at high enough volumes can be potentially very destructive to both your sound equipment and your hearing (not to mention, your game's enjoyability).
+  - Checks to prevent this have not been implemented in order to maximize performance potential, so choose your parameters wisely. The current parameter defaults are unlikely to have this problem.
+  - Generally speaking, a sound that doesn't seem to be fading at a somewhat natural rate is a parameter red flag. When in doubt, it's best to be conservative and save yourself the risk of destroying your game's sound.
 
 - BETTER_REVERB requires a lot of memory, but you may not need to use all of it if you're interested in performance.
   - Memory allocation is defined by `BETTER_REVERB_SIZE` in `src/audio/synthesis.h`, and can be adjusted as needed to optimize and not waste memory usage.
@@ -107,6 +139,10 @@ The amount of reverb that gets processed can be controlled by three different el
 - Area Presets
   - These values are defined in `levels/level_defines.h`.
   - Each area preset adds a static value to the amount of reverb that gets processed for every sound effect for that area (excluding sounds that disable reverb outright). These are the same echo parameters that can be set in fast64. Presets can only support up to three areas per level, so any areas beyond this will fall back to the third area's preset.
+  - Alternatively, the `SET_ECHO` level script command can be employed to override the values in `levels/level_defines.h`. This is usable for any number of areas in a level, so it will not be doomed to falling back to the third area's value if you have more than 3. This can also differentiate values for console and emulator.
+    - `SET_ECHO` takes in two arguments:
+      - `console` - The area echo to be used when playing on console
+      - `emulator` - The area echo to be used when playing on emulator
 
 - Individual SFX
   - Mini sequences for every sound effect are defined in `sound/sequences/00_sound_player.s`.
@@ -115,6 +151,26 @@ The amount of reverb that gets processed can be controlled by three different el
 - M64 Sequences
   - Each individual sequence channel supports an Effect parameter that can be set to it. This command is represented by 0xD4 in the game. MIDI files that are imported into SEQ64 for conversion can also represent it with CC 91.
   - M64 sequence parameters are not influenced by area presets nor individual sfx parameters.
+
+# In-Game Testing
+
+Need help optimizing a reverb preset? Puppyprint Debug has two features that can help you both fine tune reverb presets and optimize it for performance. To enable, uncomment the define for `PUPPYPRINT_DEBUG` in `include/config/config_debug.h`.
+
+### Profiling
+
+In the Puppyprint Debugger, go to the `Audio` page. There, you will see a breakdown for the audio runtimes and memory usage.
+
+- All of BETTER_REVERB's runtime will be reflected as part of `Reverb` profiling. BETTER_REVERB's performance demand is very stable and will not fluctuate much unless swapping presets, however the report may still waver a little based on unrelated factors bundled into the same category. Check the runtime report in a place like a level's act selector for the most stable readings. Note that any performance readings on emulators will most likely be extremely inaccurate to real hardware.
+
+- BETTER_REVERB's memory requirements are predictable and will never change until a new preset is used. You can see how much memory in the pool is occupied at any given time, and you can also reduce the BETTER_REVERB memory reservations in `src/audio/synthesis.h` appropriately in order to save on global memory. If not enough memory is allocated when a preset is used, the game should fail an assertion check and instantly crash.
+
+### Preset Testing
+
+In the Puppyprint Debugger, go to the `Reverb Config` page. There, you will be provided a list of preset options to play around with. Every main reverb parameter can be adjusted in this menu, in addition to the Area Echo for sound effects.
+
+There are two testing presets that you can switch between for A/B testing. These are designed with efficiency in mind to minimize the amount of time needed to produce a quality preset that can be copied into the game code.
+
+Lightweight parameters, Delays arrays, and Reverb Mults arrays can be assigned, but not configured during runtime. Any adjustments must be made prior to compiling the game.
 
 # Additional Help
 
