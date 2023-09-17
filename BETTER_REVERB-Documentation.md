@@ -1,6 +1,6 @@
 # Summary
 
-The "BETTER_REVERB" patch is designed to override vanilla Super Mario 64's idea of reverb, which really is just nothing more than a basic echo effect. This patch aims to bring in a much more convincing soundscape that can make your hack's music and environment really stand out.
+The "BETTER_REVERB" patch is designed to override vanilla Super Mario 64's idea of reverb, which really is just nothing more than a basic echo effect. This patch aims to bring in a much more convincing soundscape that can allow your hack's music and environment to really stand out.
 
 BETTER_REVERB uses an optimized CPU algorithm that makes it suitable for use with console hacks when fed the right parameters. Although, keep in mind that it will generally eat a fair bit of CPU when in use. It is important to be conservative with your preset parameter selections in CPU-heavy situations, especially if you want to support console. BETTER_REVERB's runtime demand on its own is always constant, and will not change unless the preset it's using changes. More details relating to performance can be found in the [presets section](https://github.com/HackerN64/HackerSM64/wiki/BETTER_REVERB-Documentation/#better_reverb-presets).
 
@@ -149,7 +149,7 @@ The amount of reverb that gets processed can be controlled by three different el
   - For any sound you wish to adjust the presence of reverb to, apply the `.set_reverb` command appropriately. See examples of how other sounds use it to get a better feel behind how it works.
 
 - M64 Sequences
-  - Each individual sequence channel supports an Effect parameter that can be set to it. This command is represented by 0xD4 in the game. MIDI files that are imported into SEQ64 for conversion can also represent it with CC 91.
+  - Each individual sequence channel supports an Effect parameter that can be set to it. This command is represented by 0xD4 in the game. MIDI files that are imported into [SEQ64](https://github.com/sauraen/seq64/releases) for conversion can also represent it using CC 91.
   - M64 sequence parameters are not influenced by area presets nor individual sfx parameters.
 
 # In-Game Testing
@@ -158,15 +158,15 @@ Need help optimizing a reverb preset? Puppyprint Debug has two features that can
 
 ### Profiling
 
-In the Puppyprint Debugger, go to the `Audio` page. There, you will see a breakdown for the audio runtimes and memory usage.
+In the Puppyprint Debugger, go to the Audio page. There, you will see a breakdown for the audio runtimes and memory usage.
 
-- All of BETTER_REVERB's runtime will be reflected as part of `Reverb` profiling. BETTER_REVERB's performance demand is very stable and will not fluctuate much unless swapping presets, however the report may still waver a little based on unrelated factors bundled into the same category. Check the runtime report in a place like a level's act selector for the most stable readings. Note that any performance readings on emulators will most likely be extremely inaccurate to real hardware.
+- All of BETTER_REVERB's runtime will be reflected as part of Reverb profiling. BETTER_REVERB's performance demand is very stable and will not fluctuate much unless swapping presets, however the report may still waver a little based on unrelated factors bundled into the same category. Check the runtime report in a place like a level's act selector for the most stable readings. Note that any performance readings on emulators will most likely be extremely inaccurate to real hardware.
 
 - BETTER_REVERB's memory requirements are predictable and will never change until a new preset is used. You can see how much memory in the pool is occupied at any given time, and you can also reduce the BETTER_REVERB memory reservations in `src/audio/synthesis.h` appropriately in order to save on global memory. If not enough memory is allocated when a preset is used, the game should fail an assertion check and instantly crash.
 
 ### Preset Testing
 
-In the Puppyprint Debugger, go to the `Reverb Config` page. There, you will be provided a list of preset options to play around with. Every main reverb parameter can be adjusted in this menu, in addition to the Area Echo for sound effects.
+In the Puppyprint Debugger, go to the Reverb Config page. There, you will be provided a list of preset options to play around with. Every main reverb parameter can be adjusted in this menu, in addition to the Area Echo for sound effects.
 
 There are two testing presets that you can switch between for A/B testing. These are designed with efficiency in mind to minimize the amount of time needed to produce a quality preset that can be copied into the game code.
 
