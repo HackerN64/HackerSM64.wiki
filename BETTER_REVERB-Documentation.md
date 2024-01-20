@@ -111,6 +111,7 @@ Here is a description of the lightweight parameters in order:
   - Advanced parameter; affects the intensity of the signal from the last filter retransmitted back into the first filter.
 
 - `BETTER_REVERB_MULTIPLE_LIGHT`
+  - Removed in HackerSM64 2.2+
   - Overrides `*reverbMultsL` and `*reverbMultsR`
   - Advanced parameter; multiplier for the final output signal of the very last filter.
 
