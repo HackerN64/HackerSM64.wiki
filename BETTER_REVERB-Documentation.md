@@ -87,7 +87,7 @@ BETTER_REVERB presets are located in `src/audio/data.c`. Here is a description o
   - This differs from `reverbIndex` in that it is only applied to the final output signal. `reverbIndex` does not get applied to the final output signal directly at all.
   - Differing left and right values can add a bit of stereo depth to your sound, but may be somewhat difficult to balance properly. When only using 3 filters, the left and right values will be averaged together to help counteract this potential imbalance.
   - These settings are ignored when using lightweight settings.
-  - Values overridden when `useLightweightSetting` is enabled.
+  - Values unused when `useLightweightSetting` is enabled. (Versions older than HackerSM64 2.2 override this).
 
 ### Lightweight Parameters
 
