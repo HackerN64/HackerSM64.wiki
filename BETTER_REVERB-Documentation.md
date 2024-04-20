@@ -126,7 +126,7 @@ Here is a description of the lightweight parameters in order:
   - To get a better idea of how much memory is actually being used at any point in time, enable `PUPPYPRINT_DEBUG` in `include/config/config_debug.h` and look at the Audio page.
   - If an insufficient amount of memory has been allocated, an assertion should be thrown that will trigger an immediate game crash. This is to prevent the alternative option, which most likely would manifest itself in the form of either an unrelated crash or some seriously unpleasant game audio.
 
-- For a more specific perspective on roughly (albeit not exactly) what's going on under the hood, please reference [this diagram](https://freeverb3vst.osdn.jp/tips/REV_algo.jpg).
+- For a more specific perspective on roughly (albeit not exactly) what's going on under the hood, please reference [this diagram](https://github.com/HackerN64/HackerSM64/assets/22061597/43607b8c-bc7a-443c-b259-5a5a4afe3d45).
 
 # Proper Application and Usage
 
