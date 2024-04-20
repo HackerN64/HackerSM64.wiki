@@ -99,7 +99,7 @@ Here is a description of the lightweight parameters in order:
   - Overrides `filterCount`
   - This represents the number of all-pass filters to use when processing the reverb.
   - The lightweight filter count setting is special in that it does not need to be a multiple of 3.
-    - Values from 1 to `NUM_ALLPASS` are all valid, although 2 is usually recommended. A value of 1 will improve performance at the cost of saturation, while values larger than 3 can offset the performance benefits of using lightweight settings in the first place.
+    - Values from 1 to `NUM_ALLPASS` are all valid, although 2 is usually recommended. A value of 1 will improve performance at the cost of saturation, while values larger than 2 can offset the performance benefits of using lightweight settings in the first place.
     - This will behave differently to that of non-lightweight in all cases, but the default value of 2 will sound most comparable to a non-lightweight value of 3.
 
 - `BETTER_REVERB_GAIN_INDEX_LIGHT`
