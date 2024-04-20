@@ -87,7 +87,7 @@ BETTER_REVERB presets are located in `src/audio/data.c`. Here is a description o
   - This differs from `reverbIndex` in that it is only applied to the final output signal. `reverbIndex` does not get applied to the final output signal directly at all.
   - Differing left and right values can add a bit of stereo depth to your sound, but may be somewhat difficult to balance properly. When only using 3 filters, the left and right values will be averaged together to help counteract this potential imbalance.
   - These settings are ignored when using lightweight settings.
-  - Values unused when `useLightweightSetting` is enabled. (Versions older than HackerSM64 2.2 override this.)
+  - Values unused when `useLightweightSetting` is enabled.
 
 ### Lightweight Parameters
 
@@ -109,11 +109,6 @@ Here is a description of the lightweight parameters in order:
 - `BETTER_REVERB_REVERB_INDEX_LIGHT`
   - Overrides `reverbIndex`
   - Advanced parameter; affects the intensity of the signal from the last filter retransmitted back into the first filter.
-
-- `BETTER_REVERB_MULTIPLE_LIGHT`
-  - Deprecated in HackerSM64 2.2+
-  - Overrides `*reverbMultsL` and `*reverbMultsR`
-  - Advanced parameter; multiplier for the final output signal of the very last filter.
 
 ### Additional Notes
 
