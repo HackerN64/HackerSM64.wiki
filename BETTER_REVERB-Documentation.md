@@ -118,7 +118,7 @@ Here is a description of the lightweight parameters in order:
 
 - **IMPORTANT:** If after changing the parameters, you hear developing noise that keeps increasing in intensity, this likely indicates a usage of unstable reverb parameters.
   - This is known as sound feedback. If this happens, stop immediately and reduce any suspect parameters. Noise like this at high enough volumes can be potentially very destructive to both your sound equipment and your hearing (not to mention, your game's enjoyability).
-  - Checks to prevent this have not been implemented in order to maximize performance potential, so choose your parameters wisely. The current parameter defaults are unlikely to have this problem.
+  - Checks to prevent this have not been implemented in order to maximize performance potential, so choose your parameters wisely. The current parameter defaults are safe and will not have this problem.
   - Generally speaking, a sound that doesn't seem to be fading at a somewhat natural rate is a parameter red flag. When in doubt, it's best to be conservative and save yourself the risk of destroying your game's sound.
 
 - BETTER_REVERB requires a lot of memory, but you may not need to use all of it if you're interested in performance.
