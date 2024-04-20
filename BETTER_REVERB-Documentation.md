@@ -112,7 +112,7 @@ Here is a description of the lightweight parameters in order:
 
 ### Additional Notes
 
-- When using a set of demanding parameters for emulator, any emulators that are using a counter factor greater than 1 or that are not overclocking CPU can suffer horribly and pretty much render the game unplayable. With no performance restrictions whatsoever, even counter factor 1 may not be good enough to run at full speed, or at the very least may increase level load times dramatically. **(NOTE: At the time of writing, very high CPU demands on emulator can also lead to random crashes, so please follow one of the below suggestions!)**
+- When using a set of demanding parameters for emulator, any emulators that are using a counter factor greater than 1 or that are not overclocking CPU can suffer horribly and pretty much render the game unplayable. With no performance restrictions whatsoever, even counter factor 1 may not be good enough to run at full speed, or at the very least may increase level load times dramatically.
   - To get around this problem, please enable RCVI Hack in `include/config/config_rom.h`.
   - If you do not want to use RCVI Hack, try to keep your emulator presets in check with console-acceptable requirements, or just share the same preset between console and emulator (assuming said preset actually runs sufficiently on console).
 
