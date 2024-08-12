@@ -1,7 +1,7 @@
 # Tutorials
 <details>
     <summary>
-        <h2><a href="https://github.com/HackerN64/HackerSM64/wiki/Installing-HackerSM64">Installing HackerSM64</a></h2>
+        <h3><a href="https://github.com/HackerN64/HackerSM64/wiki/Installing-HackerSM64">Installing HackerSM64</a></h3>
     </summary>
 &nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Installing-WSL">Installing WSL</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Setting-up-the-Ubuntu-Terminal">Setting up the Ubuntu Terminal</a><br>
@@ -11,7 +11,7 @@
 </details>
 <details>
     <summary>
-        <h2>Hacking Pro Tips</h2>
+        <h3>Hacking Pro Tips</h3>
     </summary>
 &nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Getting-Started:-Git">Getting Started: Git</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Troubleshooting-Git">Troubleshooting Git</a><br>
