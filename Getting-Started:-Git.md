@@ -1,4 +1,4 @@
-If you're working on a major hack in decomp, you'd be stupid not to use Git. But a lot of confusion arises around the tool, so let's clear it up with a guide! Here you'll learn just what Git is, and work around many of its most common features.
+If you're working on a hack using any variant of decomp (such as HackerSM64), you'd be stupid not to use Git. But a lot of confusion arises around the tool, so let's clear it up with a guide! Here you'll learn just what Git is, and work around many of its most common features.
 
 ## What is Git?
 
@@ -14,15 +14,15 @@ And the answer to that is, yes! Git can be used to collaborate with people all o
 
 GitHub is a website where you can host a git repository for others to download and make changes to. From there, they can make a "Pull Request" to your repository, and you (and potentially a team of reviewers) can choose whether you want that change merged in. 
 
-Collaboration on a small scale through a private GitHub repo is the gold standard around the decomp community, but some users prefer other hosting services like GitLab and BitBucket, since they're able to be self-hosted.
+Collaboration on a small scale through a private GitHub repo is the gold standard around the community, but some users prefer other hosting services like GitLab and BitBucket, since they're able to be self-hosted.
 
 ## How can I get started?
 
-You already did! When downloading decomp for the first time, you ran this command:
+You already did! When downloading HackerSM64 for the first time, you ran this command:
 ```
-git clone https://github.com/n64decomp/sm64/
+git clone https://github.com/HackerN64/HackerSM64.git
 ```
-This downloads the decomp files, as well as its history as a Git repo. Run:
+This downloads all of the code repository's files, as well as its history as a Git repo. Run:
 ```
 git log
 ```
@@ -118,9 +118,9 @@ If a text editor pops up, press Ctrl-X to close out of it. Now check the `git lo
 Git stores all your changes locally, so how are you supposed to sync your changes? Of course, by hosting a server that you and collaborators can access and sharing the password/SSH keys to it, making sure that server is always online so that you can commit to it whenever you want!
 
 Just kidding! GitHub does all of that for you! Let's see how to do that:
-1. On GitHub, go to [SM64 Decomp's page](https://github.com/n64decomp/sm64/)
+1. On GitHub, go to [HackerSM64's page](https://github.com/HackerN64/HackerSM64/)
 2. Hit the Fork button on the top right corner
-3. On your new repo based on decomp, and under the green Code button, copy the SSH link and put it somewhere for later
+3. On your new forked repo, and under the green Code button, copy the SSH link and put it somewhere for later
 4. Follow [This tutorial](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) to get a new SSH key, and [this tutorial](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account) to allow your GitHub account to use that key
 5. Run
 ```
@@ -133,4 +133,4 @@ git push my_remote_name master
 
 ---
 
-### Congratulations! You now know what Git can do, and are ready to use it to create awesome decomp hacks (and other software projects)!
+### Congratulations! You now know what Git can do, and are ready to use it to create awesome HackerSM64 hacks (and other software projects)!
