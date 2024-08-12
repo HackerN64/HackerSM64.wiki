@@ -104,7 +104,7 @@ Here is a description of the lightweight parameters in order:
 
 - `BETTER_REVERB_GAIN_INDEX_LIGHT`
   - Overrides `gainIndex`
-  - Advanced parameter; affects the signal immediately retransmitted back into a filter or the next filter in the chain (for all filters but the final one).
+  - Advanced parameter; affects the signal immediately retransmitted back into a filter or the next filter in the chain.
 
 - `BETTER_REVERB_REVERB_INDEX_LIGHT`
   - Overrides `reverbIndex`
