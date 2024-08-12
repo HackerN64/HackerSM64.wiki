@@ -1,5 +1,7 @@
 ### _IMPORTANT: S2DEX Text Engine will no longer be available in HackerSM64 v3.0.0 or newer!_
+
 ___
+
 # S2DEX Text Engine
 
 ## Features
