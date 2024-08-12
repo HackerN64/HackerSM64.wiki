@@ -1,5 +1,7 @@
 ### _IMPORTANT: Puppy Camera 2 will no longer be available in HackerSM64 v3.0.0 or newer!_
 
+___
+
 # Introduction
 Puppy Camera 2 is a fully custom camera written from the ground up to provide an alternative to SM64's standard camera system. Common attributes that you'd expect in more modern games can be freely customised in game by the player. Furthermore, developers are able to work with more advanced aspects of the camera easier than any other, using integrated systems to create custom camera angles and entirely new cutscenes.
 ### Index
