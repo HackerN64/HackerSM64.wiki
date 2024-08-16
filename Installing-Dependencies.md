@@ -1,6 +1,10 @@
 HackerSM64 has a few dependencies that need to be installed on your Linux filesystem in order to compile. 
 
-In your Ubuntu terminal, run this command:
+New Ubuntu installations likely need their package lists updated to find new packages. To update package lists, run the following command:
+
+`sudo apt update`
+
+To install the required dependencies, run this command:
 
 `sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3 gcc-mips-linux-gnu`
 
