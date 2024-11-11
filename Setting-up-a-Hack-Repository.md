@@ -10,11 +10,11 @@ Now, you'll want to run the command `git clone https://github.com/HackerN64/Hack
 
 Despite having all of the dependencies installed and the game code downloaded, you will still not be able to build your own ROM yet. This is because the Super Mario 64 decompilation project (and any forks of it such as this one) does not provide assets such as textures and music. Instead, it extracts these assets from a vanilla SM64 ROM that the user provides. This means that you will need to acquire this vanilla ROM yourself, through some means or another. We cannot provide or link to this ROM ourselves - Google can help you in this case. Make sure that it's the US version, which typically has the `(U)` label on its filename.
 
-Once you've obtained a ROM of the vanilla US version of SM64, rename it to the filename `baserom.us.z64`. Keep this in a safe place, as you will need it for every hack that you create. Copy it into the root folder of the repository you made earlier, and congratulations, HackerSM64 will now be able to build!
+Once you've obtained a ROM of the vanilla US version of SM64 copy it into the root folder of the repository you made earlier, and congratulations, HackerSM64 will now be able to build!
 
 ![image](https://user-images.githubusercontent.com/20480418/168218882-f31f18bd-01c0-4e2b-87c7-458058fd512a.png)
 
-Note: Your baseroms can be stored in a global folder, so you can skip this step in future projects. This is located in `~/.local/share/HackerSM64/` (Pro Users: `$XDG_DATA_HOME/HackerSM64/`)
+Note: Your baseroms can also be stored in a global folder, so you can skip the previous step in future projects. This is located in `~/.local/share/HackerSM64/` (Pro Users: `$XDG_DATA_HOME/HackerSM64/`)
 
 To build it, run the command `make -j$(nproc)` in Linux at the root of your repository. After a few seconds of a lot of text running across the screen as part of the build process, you will have just created your first ROM! You can find it at `<name of project>/build/us_n64/sm64.z64`, which can be run in any good N64 emulator (or even loaded onto a real N64 with a flash cart).
 
