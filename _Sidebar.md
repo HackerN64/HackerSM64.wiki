@@ -8,6 +8,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Mounting-WSL-to-Drive">Mounting WSL to Drive</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Installing-Dependencies">Installing Dependencies</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Setting-up-a-Hack-Repository">Setting up a Hack Repository</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;• <a href="https://github.com/HackerN64/HackerSM64/wiki/Creating-a-New-Git-Remote">Creating a New Git Remote</a><br>
 </details>
 <details>
     <summary>
