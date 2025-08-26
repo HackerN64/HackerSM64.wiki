@@ -24,6 +24,8 @@ Next up, simply run `git push` in the terminal. If everything is set up correctl
 
 <img width="720" height="480" alt="image" src="https://github.com/user-attachments/assets/856135e4-453c-414f-ad3d-e3ad2dc3186c" /><br>
 
+Congratulations, you have successfully backed up your repository! However, you will still want to commit to it very regularly as you make new changes to your project, not unlike regularly saving a document in case your computer crashes or something else unexpected happens. For more Git usage tips, check out the Hacking Pro Tips tab on the sidebar, or better yet take a look at other external Git resources or usage tutorials! Git is a very common tool used across almost all modern software development, and will be covered in-depth all over the web. Most beginner resources you find will still be very applicable to a romhacking project, while also being much more fleshed out than what we are able to cover here.
+
 <table>
   <tbody>
     <tr>
