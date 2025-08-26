@@ -61,6 +61,8 @@ Now that you're on a new branch, let's make some changes!
 1. Open up your [text editor](https://romhacking.com/forum/6065b1f5075b4d10db28da58/6065b482075b4d10db28da66/606b4d723b1fd40ccc8e6c37) and make a change to some random file. Maybe you want to change some text, or do a debug print somewhere.
 2. After that change is made, commit it using
 ```
+git add --all
+
 git commit -m "short description of what you changed"
 ```
 
