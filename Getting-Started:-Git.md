@@ -117,7 +117,7 @@ If a text editor pops up, press Ctrl-X to close out of it. Now check the `git lo
 
 Git stores all your changes locally, so how are you supposed to sync your changes? Of course, by hosting a server that you and collaborators can access and sharing the password/SSH keys to it, making sure that server is always online so that you can commit to it whenever you want!
 
-Just kidding! GitHub does all of that for you! Let's see how to do that:
+Just kidding! GitHub does all of that for you! Let's see how to do that (_NOTE: If you're interested in creating a personal project instead of contributing back to the main HackerSM64 repo, [follow this guide](https://github.com/HackerN64/HackerSM64/wiki/Creating-a-New-Git-Remote) instead!_)
 1. On GitHub, go to [HackerSM64's page](https://github.com/HackerN64/HackerSM64/)
 2. Hit the Fork button on the top right corner
 3. On your new forked repo, and under the green Code button, copy the SSH link and put it somewhere for later
