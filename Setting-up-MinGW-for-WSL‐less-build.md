@@ -3,7 +3,7 @@ How to build HackerSM64 using MinGW on Windows. Compilers SDK will take ~1Gb of 
 1) Download necessary tools
  * [Cmder](https://cmder.app/) - click "Download Full" to have git
  * [winlibs](https://github.com/brechtsanders/winlibs_mingw/releases/download/14.1.0posix-18.1.5-11.0.1-ucrt-r1/winlibs-x86_64-posix-seh-gcc-14.1.0-mingw-w64ucrt-11.0.1-r1.zip) - using UCRT runtime without LLVM
- * [winn64libs](https://github.com/aglab2/winn64libs/releases/download/1.2/n64libs.zip)
+ * [winn64libs](https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs.zip)
  * [Python](https://www.python.org/ftp/python/3.12.3/python-3.12.3-amd64.exe)
  * [ripgrep](https://github.com/BurntSushi/ripgrep/releases/download/14.1.0/ripgrep-14.1.0-x86_64-pc-windows-msvc.zip) - latest release for ripgrep
 
