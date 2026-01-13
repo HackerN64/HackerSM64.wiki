@@ -8,7 +8,7 @@ To install the required dependencies, run this command:
 
 `sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3 gcc-mips-linux-gnu`
 
-Note that this repository also requires the `gcc-mips-linux-gnu` package. **This package is no longer provided by apt in Ubuntu 25.10 or newer, meaning you'll need to downgrade, grab it from elsewhere, or compile it yourself! This process will not be covered in this guide.**
+Note that this repository also requires the `gcc-mips-linux-gnu` package. **This package is no longer provided by apt in Ubuntu 25.10 or newer, meaning you'll either need to downgrade, grab it from elsewhere, or compile it yourself! This process will not be covered in this guide until we have a better solution in place.**
 
 ***
 
