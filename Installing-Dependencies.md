@@ -12,7 +12,7 @@ Note that this repository also requires the `gcc-mips-linux-gnu` package. **This
 
 ***
 
-If you're using a Linux distro other than Ubuntu, these are the install strings you should use instead:
+If you're using a Linux distro other than Ubuntu or Debian, these are the install strings you should use instead:
 
 #### Fedora/CentOS/RHEL
  - `sudo dnf update`
