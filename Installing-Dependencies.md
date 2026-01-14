@@ -13,7 +13,9 @@ On Ubuntu 25.10 custom MIPS toolchain has to be used. Install the other dependen
 `sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3 ripgrep`
 
 Download the toolchain for your platform (x86_64 or ARM64)
+
 x86_64: https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix.zip
+
 ARM64: https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix-arm64.zip
 
 Extract the toolchain and place it in /opt (assuming extracted zip in Downloads folder)
