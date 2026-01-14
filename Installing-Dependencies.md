@@ -4,11 +4,11 @@ New Ubuntu installations likely need their package lists updated to find new pac
 
 `sudo apt update`
 
-To install the required dependencies, run this command (Ubuntu 25.04 and previously):
+To install the required dependencies, run this command (**Ubuntu 25.04 and previously**):
 
 `sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3 gcc-mips-linux-gnu`
 
-On Ubuntu 25.10 custom MIPS toolchain has to be used. Install the other dependencies
+**On Ubuntu 25.10** custom MIPS toolchain has to be used. Install the other dependencies
 
 `sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3 ripgrep`
 
