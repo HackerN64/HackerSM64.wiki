@@ -28,6 +28,23 @@ echo /opt/n64-sdk/bin >> ~/.bashrc
 
 Restart the terminal to apply ~/.bashrc changes. You should be able to see
 ```
+ $ mips-n64-gcc --version
+mips-n64-gcc (GCC) 14.3.0
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+```
+
+You should be able to build the repo using `make`:
+```
+ $ make -j12
+...
+0f81cb60eb00cdb535d874526e548355315641d3  build/us_n64/sm64.z64
+Build succeeded.
+==== Build Options ====
+Version:        us
+Microcode:      f3dzex
+Console:        n64
 ```
 
 ***
