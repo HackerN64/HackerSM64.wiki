@@ -70,6 +70,7 @@ If you're using a Linux distro other than Ubuntu or Debian, these are the instal
  - You will also need some packages from the AUR:
     - First, get `mips64-elf-gcc-stage1`
     - Next, install `mips64-elf-binutils` and `mips64-elf-gcc`
+    - If you do not want to use AUR, follow the same steps as Ubuntu to install a custom toolchain.
 
 <table>
   <tbody>
