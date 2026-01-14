@@ -25,7 +25,7 @@ sudo mv ~/Downloads/sdk /opt/n64-sdk
 
 Add toolchain path to PATH in ~/.bashrc or other rc script for your shell interpreter
 ```
-echo /opt/n64-sdk/bin >> ~/.bashrc
+echo PATH=$PATH:/opt/n64-sdk/bin >> ~/.bashrc
 ```
 
 Restart the terminal to apply ~/.bashrc changes. You should be able to see
