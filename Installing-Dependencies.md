@@ -4,11 +4,31 @@ New Ubuntu installations likely need their package lists updated to find new pac
 
 `sudo apt update`
 
-To install the required dependencies, run this command:
+To install the required dependencies, run this command (Ubuntu 25.04 and previously):
 
 `sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3 gcc-mips-linux-gnu`
 
-Note that this repository also requires the `gcc-mips-linux-gnu` package. **This package is no longer provided by apt in Ubuntu 25.10 or newer, meaning you'll either need to downgrade, grab it from elsewhere, or compile it yourself! This process will not be covered in this guide until we have a better solution in place.**
+On Ubuntu 25.10 custom MIPS toolchain has to be used. Install the other dependencies
+
+`sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3 ripgrep`
+
+Download the toolchain for your platform (x86_64 or ARM64)
+x86_64: https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix.zip
+ARM64: https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix-arm64.zip
+
+Extract the toolchain and place it in /opt (assuming extracted zip in Downloads folder)
+```
+sudo mv ~/Downloads/sdk /opt/n64-sdk
+```
+
+Add toolchain path to PATH in ~/.bashrc or other rc script for your shell interpreter
+```
+echo /opt/n64-sdk/bin >> ~/.bashrc
+```
+
+Restart the terminal to apply ~/.bashrc changes. You should be able to see
+```
+```
 
 ***
 
