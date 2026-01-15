@@ -8,9 +8,9 @@ Now, you'll want to run the command `git clone https://github.com/HackerN64/Hack
 
 ![image](https://user-images.githubusercontent.com/20480418/168221538-86587bae-e2a6-4189-996a-fb4fe011142b.png)
 
-Despite having all of the dependencies installed and the game code downloaded, you will still not be able to build your own ROM yet. This is because the Super Mario 64 decompilation project (and any forks of it such as this one) does not provide assets such as textures and music. Instead, it extracts these assets from a vanilla SM64 ROM that the user provides. This means that you will need to acquire this vanilla ROM yourself, through some means or another. We cannot provide or link to this ROM ourselves - Google can help you in this case. Make sure that it's the US version, which typically has the `(U)` label on its filename.
+Despite having all of the dependencies installed and the game code downloaded, you will still not be able to build your own ROM yet. This is because the Super Mario 64 decompilation project (and any forks of it such as this one) does not provide assets such as textures and music. Instead, it extracts these assets from a vanilla SM64 ROM that the user provides. We cannot legally provide or link to a vanilla SM64 ROM ourselves - you will need to figure this out on your own. The ROM also needs to be the US version of SM64, as that's the only one fully supported by HackerSM64.
 
-Once you've obtained a ROM of the vanilla US version of SM64, copy it into the root folder of the repository you made earlier, and congratulations, HackerSM64 will now be able to build!
+Once you have a ROM for the vanilla US version of SM64, copy it into the root folder of the repository you made earlier, rename it to `baserom.us.z64`, and congratulations, HackerSM64 should now be able to build!
 
 ![image](https://user-images.githubusercontent.com/20480418/168218882-f31f18bd-01c0-4e2b-87c7-458058fd512a.png)
 
