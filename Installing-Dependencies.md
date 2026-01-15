@@ -10,7 +10,7 @@ To install the required dependencies, run this command (**Ubuntu 25.04 and previ
 
 **On Ubuntu 25.10** custom MIPS toolchain has to be used. Install the other dependencies
 
-`sudo apt install -y build-essential git libcapstone-dev pkgconf python3 ripgrep`
+`sudo apt install -y build-essential git libcapstone-dev pkgconf python3 ripgrep unzip`
 
 Download the toolchain for your platform (x86_64 or ARM64)
 
@@ -21,6 +21,7 @@ ARM64: https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix-ar
 ```
 cd ~
 wget https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix.zip
+unzip ./n64libs-nix.zip
 ```
 
 Extract the toolchain and place it in /opt (assuming extracted zip in Downloads folder)
@@ -30,7 +31,7 @@ sudo mv ~/sdk /opt/n64-sdk
 
 Add toolchain path to PATH in ~/.bashrc or other rc script for your shell interpreter
 ```
-echo PATH=$PATH:/opt/n64-sdk/bin >> ~/.bashrc
+echo PATH=\$PATH:/opt/n64-sdk/bin >> ~/.bashrc
 ```
 
 Restart the terminal to apply ~/.bashrc changes. You should be able to see
