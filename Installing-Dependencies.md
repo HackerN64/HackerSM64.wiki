@@ -10,7 +10,7 @@ To install the required dependencies, run this command (**Ubuntu 25.04 and previ
 
 **On Ubuntu 25.10** custom MIPS toolchain has to be used. Install the other dependencies
 
-`sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3 ripgrep`
+`sudo apt install -y build-essential git libcapstone-dev pkgconf python3 ripgrep`
 
 Download the toolchain for your platform (x86_64 or ARM64)
 
