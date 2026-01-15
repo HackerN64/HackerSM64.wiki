@@ -4,37 +4,44 @@ New Ubuntu installations likely need their package lists updated to find new pac
 
 `sudo apt update`
 
-To install the required dependencies, run this command (**Ubuntu 25.04 and previously**):
+To install most of the required dependencies, run this command:
 
-`sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3 gcc-mips-linux-gnu`
+`sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3`
 
-**On Ubuntu 25.10** custom MIPS toolchain has to be used. Install the other dependencies
+Next, we will install the MIPS compiler, of which the instructions differ based on the version of Ubuntu being used. You can confirm which version you are on by running `lsb_release -r` in your terminal.
 
-`sudo apt install -y build-essential git libcapstone-dev pkgconf python3 ripgrep unzip`
+### **Ubuntu 24.04 and older**
 
-Download the toolchain for your platform (x86_64 or ARM64)
+Simply run this command to install MIPS GCC:
 
-x86_64: https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix.zip
+`sudo apt install -y gcc-mips-linux-gnu`
 
-ARM64: https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix-arm64.zip
+### **Ubuntu 25.10 or newer**
 
+You will need to install a custom MIPS toolchain to compile HackerSM64. Here are the applicable toolchain links you will need to reference below:
+
+- x86_64: https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix.zip
+
+- ARM64: https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix-arm64.zip
+
+Download and extract the toolchain for your platform by running the commands below in your terminal (using the x86_64 toolchain as an example):
+```bash
+cd ~/Downloads
+wget https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix.zip # replace link with ARM64 toolchain if applicable
+unzip ./n64libs-nix.zip # replace with name of ARM64 toolchain archive if applicable
 ```
-cd ~
-wget https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix.zip
-unzip ./n64libs-nix.zip
+
+Move the extracted toolchain and place it in /opt (assuming extracted zip is in Downloads folder):
+```bash
+sudo mv ~/Downloads/sdk /opt/n64-sdk
 ```
 
-Extract the toolchain and place it in /opt (assuming extracted zip in Downloads folder)
-```
-sudo mv ~/sdk /opt/n64-sdk
-```
-
-Add toolchain path to PATH in ~/.bashrc or other rc script for your shell interpreter
-```
+Add toolchain path to PATH in ~/.bashrc or other rc script for your shell interpreter:
+```bash
 echo PATH=\$PATH:/opt/n64-sdk/bin >> ~/.bashrc
 ```
 
-Restart the terminal to apply ~/.bashrc changes. You should be able to see
+Restart the terminal to apply ~/.bashrc changes. You should be able to see:
 ```
  $ mips-n64-gcc --version
 mips-n64-gcc (GCC) 14.3.0
@@ -45,7 +52,7 @@ warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 You should be able to build the repo using `make`:
 ```
- $ make -j12
+ $ make -j$(nproc)
 ...
 0f81cb60eb00cdb535d874526e548355315641d3  build/us_n64/sm64.z64
 Build succeeded.
