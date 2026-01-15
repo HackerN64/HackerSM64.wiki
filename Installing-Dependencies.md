@@ -50,7 +50,7 @@ This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 ```
 
-You should be able to build the repo using `make`:
+You should be able to build HackerSM64 using `make`, once you have cloned it down (covered later in this tutorial):
 ```
  $ make -j$(nproc)
 ...
