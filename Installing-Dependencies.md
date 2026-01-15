@@ -18,9 +18,14 @@ x86_64: https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix.z
 
 ARM64: https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix-arm64.zip
 
+```
+cd ~
+wget https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix.zip
+```
+
 Extract the toolchain and place it in /opt (assuming extracted zip in Downloads folder)
 ```
-sudo mv ~/Downloads/sdk /opt/n64-sdk
+sudo mv ~/sdk /opt/n64-sdk
 ```
 
 Add toolchain path to PATH in ~/.bashrc or other rc script for your shell interpreter
