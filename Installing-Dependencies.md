@@ -2,11 +2,15 @@ HackerSM64 has a few dependencies that need to be installed on your Linux filesy
 
 New Ubuntu installations likely need their package lists updated to find new packages. To update package lists, run the following command:
 
-`sudo apt update`
+```bash
+sudo apt update
+```
 
 To install most of the required dependencies, run this command:
 
-`sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3`
+```bash
+sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3
+```
 
 Next, we will install the MIPS compiler, of which the instructions differ based on the version of Ubuntu being used. You can confirm which version you are on by running `lsb_release -r` in your terminal.
 
@@ -14,7 +18,9 @@ Next, we will install the MIPS compiler, of which the instructions differ based 
 
 Simply run this command to install MIPS GCC:
 
-`sudo apt install -y gcc-mips-linux-gnu`
+```bash
+sudo apt install -y gcc-mips-linux-gnu
+```
 
 ### **Ubuntu 25.10 or newer**
 
