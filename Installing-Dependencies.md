@@ -9,7 +9,7 @@ sudo apt update
 To install most of the required dependencies, run this command:
 
 ```bash
-sudo apt install -y binutils-mips-linux-gnu build-essential git libcapstone-dev pkgconf python3
+sudo apt install -y build-essential git libcapstone-dev pkgconf python3
 ```
 
 Next, we will install the MIPS compiler, of which the instructions differ based on the version of Ubuntu being used. You can confirm which version you are on by running `lsb_release -r` in your terminal.
@@ -19,7 +19,7 @@ Next, we will install the MIPS compiler, of which the instructions differ based 
 Simply run this command to install MIPS GCC:
 
 ```bash
-sudo apt install -y gcc-mips-linux-gnu
+sudo apt install -y gcc-mips-linux-gnu binutils-mips-linux-gnu
 ```
 
 ### **Ubuntu 25.10 or newer**
