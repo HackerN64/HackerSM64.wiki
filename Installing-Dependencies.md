@@ -92,6 +92,24 @@ If you're using a Linux distro other than Ubuntu or Debian, these are the instal
     - Next, install `mips64-elf-binutils` and `mips64-elf-gcc`
     - If you do not want to use AUR, follow the same steps as Ubuntu to install a custom toolchain.
 
+#### Docker setup
+
+If you are using a very special distro that does not work with regular Linux packages (macOS for example) or you just want to have a 1 click solution at the expense of extra disk space (roughly 600MB requires for the image), you can use prebuilt Docker container.
+
+In your HackerSM64 directory perform
+
+```
+docker pull aglab2/n64chain:latest
+docker run --rm -v ${PWD}:/workspace aglab2/n64chain:latest make -j8
+```
+
+Note that any build command in the tutorial needs to be now prefixed with `docker run --rm -v ${PWD}:/workspace aglab2/n64chain:latest` so if you would want to perform clean, you will need to run
+```
+docker run --rm -v ${PWD}:/workspace aglab2/n64chain:latest make clean
+```
+
+Note that while "git" is present in the docker container, you should use host "git" instance instead because SSH keys do not get propagated inside the container.
+
 <table>
   <tbody>
     <tr>
