@@ -34,7 +34,7 @@ Download and extract the toolchain for your platform by running the commands bel
 ```bash
 mkdir -p ~/Downloads # In case this folder doesn't already exist
 cd ~/Downloads
-wget https://github.com/aglab2/winn64libs/releases/download/3.0/n64libs-nix-amd64.zip.zip # replace link with ARM64 toolchain if applicable
+wget https://github.com/aglab2/winn64libs/releases/download/3.0/n64libs-nix-amd64.zip # replace link with ARM64 toolchain if applicable
 unzip ./n64libs-nix.zip # replace with name of ARM64 toolchain archive if applicable
 ```
 
