@@ -26,15 +26,15 @@ sudo apt install -y gcc-mips-linux-gnu binutils-mips-linux-gnu
 
 You will need to install a custom MIPS toolchain to compile HackerSM64. Here are the applicable toolchain links you will need to reference below:
 
-- x86_64: https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix.zip
+- x86_64: https://github.com/aglab2/winn64libs/releases/download/3.0/n64libs-nix-amd64.zip
 
-- ARM64: https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix-arm64.zip
+- ARM64: https://github.com/aglab2/winn64libs/releases/download/3.0/n64libs-nix-arm64.zip
 
 Download and extract the toolchain for your platform by running the commands below in your terminal (using the x86_64 toolchain as an example):
 ```bash
 mkdir -p ~/Downloads # In case this folder doesn't already exist
 cd ~/Downloads
-wget https://github.com/aglab2/winn64libs/releases/download/2.0/n64libs-nix.zip # replace link with ARM64 toolchain if applicable
+wget https://github.com/aglab2/winn64libs/releases/download/3.0/n64libs-nix.zip # replace link with ARM64 toolchain if applicable
 unzip ./n64libs-nix.zip # replace with name of ARM64 toolchain archive if applicable
 ```
 
@@ -51,8 +51,8 @@ echo PATH=\$PATH:/opt/n64-sdk/bin >> ~/.bashrc
 Restart the terminal to apply ~/.bashrc changes. You should be able to see:
 ```
  $ mips-n64-gcc --version
-mips-n64-gcc (GCC) 14.3.0
-Copyright (C) 2024 Free Software Foundation, Inc.
+mips-n64-gcc (GCC) 16.1.0
+Copyright (C) 2026 Free Software Foundation, Inc.
 This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 ```
