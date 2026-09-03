@@ -1,6 +1,6 @@
 Decomplicator is a tool that can automate the process of setting up a build environment for HackerSM64, and simplify common decomp ROM hacking tasks, like building the ROM. It is intended to provide newcomers to decomp ROM hacking an easy way to get started on their project.
 
-To get started, [download Decomplicator](https://github.com/LucretiaArc/Decomplicator). You can find the latest version by clicking the link in the project README, or from the Releases section on the right.
+To get started, [download Decomplicator](https://github.com/LucretiaArc/Decomplicator/releases/latest).
 
 _Note: Decomplicator uses MinGW under the hood to build the ROM. You can also set up a MinGW environment separately, if you'd like, by following [this guide](https://github.com/HackerN64/HackerSM64/wiki/Setting-up-MinGW-for-WSL%E2%80%90less-build)._
 
