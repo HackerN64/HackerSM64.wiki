@@ -2,6 +2,8 @@ Decomplicator is a tool that can automate the process of setting up a build envi
 
 To get started, [download Decomplicator](https://github.com/LucretiaArc/Decomplicator). You can find the latest version by clicking the link in the project README, or from the Releases section on the right.
 
+_Note: Decomplicator uses MinGW under the hood to build the ROM. You can also set up a MinGW environment separately, if you'd like, by following [this guide](https://github.com/HackerN64/HackerSM64/wiki/Setting-up-MinGW-for-WSL%E2%80%90less-build)._
+
 ## Setting up a new project
 
 1. Open Decomplicator, select _Create new project_, then click _Next_.
